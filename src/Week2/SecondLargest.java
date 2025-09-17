@@ -1,4 +1,4 @@
-package Day2;
+package Week2;
 
 import java.util.Arrays;
 public class SecondLargest {

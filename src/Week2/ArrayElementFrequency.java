@@ -1,4 +1,4 @@
-package Day2;
+package Week2;
 
 public class ArrayElementFrequency {
     public static void main(String[] args) {
