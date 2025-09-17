@@ -1,3 +1,5 @@
+package Day1;
+
 public class ReportCard {
     public static void main(String[] args) {
        int marks=92;

@@ -1,3 +1,5 @@
+package Day1;
+
 public class BankBalance {
     public static void main(String[] args) {
         //int balance=250;

@@ -1,3 +1,5 @@
+package Day1;
+
 public class Varaibles {
     public static void main(String[] args) {
         /*int age=20; //variables

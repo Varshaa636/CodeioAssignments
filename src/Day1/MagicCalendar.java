@@ -1,3 +1,5 @@
+package Day1;
+
 public class MagicCalendar {
     public static void main(String[] args) {
         /*int year=2020; ->Leap Year

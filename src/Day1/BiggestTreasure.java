@@ -1,3 +1,5 @@
+package Day1;
+
 public class BiggestTreasure {
     public static void main(String[] args) {
         //int a=10,b=25,c=7;
