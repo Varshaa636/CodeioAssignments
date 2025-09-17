@@ -1,3 +1,5 @@
+package Day2;
+
 public class SquareNumbers {
     public static void main(String[] args) {
         int n=15;

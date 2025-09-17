@@ -1,3 +1,5 @@
+package Day2;
+
 public class PatternNumberTriangle {
     public static void main(String[] args) {
         int n=5;

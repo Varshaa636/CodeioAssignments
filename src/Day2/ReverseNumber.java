@@ -1,3 +1,5 @@
+package Day2;
+
 public class ReverseNumber {
     public static void main(String[] args) {
         int n=12345; //original no
