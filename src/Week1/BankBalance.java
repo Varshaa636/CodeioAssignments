@@ -1,4 +1,4 @@
-package Day1;
+package Week1;
 
 public class BankBalance {
     public static void main(String[] args) {

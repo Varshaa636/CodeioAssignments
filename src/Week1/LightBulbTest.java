@@ -1,4 +1,4 @@
-package Day1;
+package Week1;
 
 public class LightBulbTest {
     public static void main(String[] args) {
