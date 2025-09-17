@@ -1,5 +1,3 @@
-package Day2;
-
 import java.util.Arrays;
 public class SecondLargest {
     public static void main(String[] args) {

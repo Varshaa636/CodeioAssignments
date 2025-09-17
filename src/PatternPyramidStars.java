@@ -1,5 +1,3 @@
-package Day2;
-
 public class PatternPyramidStars {
     public static void main(String[] args) {
         int rows=5;
